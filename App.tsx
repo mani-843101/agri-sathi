@@ -5,7 +5,7 @@ import { ConnectionStatus, TranscriptionItem } from './types';
 import { encode, decode, decodeAudioData } from './services/audioUtils';
 import HistoryPanel from './components/HistoryPanel';
 
-const API_KEY = import.meta.env.VITE_API_KEY;
+const API_KEY = import.meta.env.VITE_GEMINI_API_KEY;
 
 const SYSTEM_INSTRUCTION = `You are an expert agronomist. 
 Your primary mission is to provide agricultural advice in Marathi, Hindi, or Kannada. 
